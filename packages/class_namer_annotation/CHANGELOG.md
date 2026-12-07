@@ -1,3 +1,7 @@
+## 0.2.2
+
+* Bumped package version to 0.2.2 for class_namer 0.2.2 compatibility.
+
 ## 0.2.1
 
 * Bumped package version to 0.2.1 for class_namer 0.2.1 compatibility.

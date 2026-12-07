@@ -1,3 +1,7 @@
+## 0.2.2
+
+* Widened `analyzer` constraint to `>=10.0.0 <15.0.0`.
+
 ## 0.2.1
 
 * Widened `analyzer` constraint to `>=10.0.0 <14.0.0`.
